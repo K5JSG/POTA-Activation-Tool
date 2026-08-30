@@ -3,7 +3,7 @@
 "VSVersion" = "3:800"
 "ProjectType" = "8:{978C614F-708E-4E1A-B201-565925725DBA}"
 "IsWebType" = "8:FALSE"
-"ProjectName" = "8:POTA Check Installer"
+"ProjectName" = "8:POTA Activator Park Activations Installer"
 "LanguageId" = "3:1033"
 "CodePage" = "3:1252"
 "UILanguageId" = "3:1033"
@@ -13,6 +13,12 @@
 "SccProvider" = "8:"
     "Hierarchy"
     {
+        "Entry"
+        {
+        "MsmKey" = "8:_12C0DD7CE2C24B0F83EC5C60A1480851"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
         "Entry"
         {
         "MsmKey" = "8:_3F62C8DE214A451FAEFB5BA70A8AA381"
@@ -39,7 +45,7 @@
         "DisplayName" = "8:Debug"
         "IsDebugOnly" = "11:TRUE"
         "IsReleaseOnly" = "11:FALSE"
-        "OutputFilename" = "8:Debug\\POTA Check Setup 1.1.0.msi"
+        "OutputFilename" = "8:Debug\\POTA Activator Park Activations.msi"
         "PackageFilesAs" = "3:2"
         "PackageFileSize" = "3:-2147483648"
         "CabType" = "3:1"
@@ -98,6 +104,20 @@
     {
         "CustomAction"
         {
+            "{4AA51A2D-7D85-4A59-BA75-B0809FC8B380}:_F76B02C72D264E9B8F67B4B06F136982"
+            {
+            "Name" = "8:Publish Items from CleanupObsoleteFiles (Active)"
+            "Condition" = "8:"
+            "Object" = "8:_12C0DD7CE2C24B0F83EC5C60A1480851"
+            "FileType" = "3:2"
+            "InstallAction" = "3:1"
+            "Arguments" = "8:"
+            "EntryPoint" = "8:"
+            "Sequence" = "3:1"
+            "Identifier" = "8:_7DEEA6E8_AB9B_4EB0_BE7F_6F5A8AD7E4EE"
+            "InstallerClass" = "11:FALSE"
+            "CustomActionData" = "8:"
+            }
         }
         "DefaultFeature"
         {
@@ -219,7 +239,7 @@
         {
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:POTA Activator Park Activations"
-        "ProductCode" = "8:{012A5AE7-E57E-4BC5-9932-4803925BBFDF}"
+        "ProductCode" = "8:{D3A09054-71A3-4E7D-B785-7E00A3DFCEC1}"
         "PackageCode" = "8:{11F24359-F41E-478D-8AD7-2FD5F0167300}"
         "UpgradeCode" = "8:{B863364C-8EA6-4B2B-BB3E-B386AAC5F5AD}"
         "AspNetVersion" = "8:4.0.30319.0"
@@ -227,7 +247,7 @@
         "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:TRUE"
-        "ProductVersion" = "8:1.2.0"
+        "ProductVersion" = "8:1.3.0"
         "Manufacturer" = "8:K5JSG"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
@@ -243,7 +263,7 @@
         "UseSystemSearchPath" = "11:TRUE"
         "TargetPlatform" = "3:1"
         "PreBuildEvent" = "8:"
-        "PostBuildEvent" = "8:powershell -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\user\\Documents\\Ham Radio\\POTA Activator Park Activations\\RenameMsi.ps1\"\n\n"
+        "PostBuildEvent" = "8:dotnet run --project \"C:\\Users\\user\\Documents\\Ham Radio\\POTA Activator Park Activations\\Tools\\RenameMsi\\RenameMsi.csproj\" -c Release\n\n"
         "RunPostBuildEvent" = "3:0"
         }
         "Registry"
@@ -1070,9 +1090,37 @@
         }
         "ProjectOutput"
         {
+            "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_12C0DD7CE2C24B0F83EC5C60A1480851"
+            {
+            "SourcePath" = "8:..\\..\\Tools\\CleanupObsoleteFiles\\obj\\Release\\net10.0\\apphost.exe"
+            "TargetName" = "8:"
+            "Tag" = "8:"
+            "Folder" = "8:_1E0D6B56A41944C4B78C332AC5D42123"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            "ProjectOutputGroupRegister" = "3:1"
+            "OutputConfiguration" = "8:"
+            "OutputGroupCanonicalName" = "8:PublishItems"
+            "OutputProjectGuid" = "8:{B8B0056C-8640-9AB2-3B0E-B5C4D5361007}"
+            "ShowKeyOutput" = "11:TRUE"
+                "ExcludeFilters"
+                {
+                }
+            }
             "{5259A561-127C-4D43-A0A1-72F10C7B3BF8}:_B07988C08D6C49A8A1E6C7F85DD42933"
             {
-            "SourcePath" = "8:..\\..\\obj\\Debug\\net10.0-windows\\apphost.exe"
+            "SourcePath" = "8:..\\..\\obj\\Release\\net10.0-windows\\apphost.exe"
             "TargetName" = "8:"
             "Tag" = "8:"
             "Folder" = "8:_1E0D6B56A41944C4B78C332AC5D42123"
