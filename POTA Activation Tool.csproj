@@ -8,13 +8,14 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
-    <Authors>Jeremy S. Gaynor, K5JSG</Authors>
+    <Authors>Jeremy S. Gaynor</Authors>
     <Company>K5JSG</Company>
-    <Copyright>Copyright © 2026. Jeremy S. Gaynor, K5JSG. All Rights Reserved.</Copyright>
+    <Copyright>Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.</Copyright>
     <Description>This program is designed to get all parks in a state with their counties, and then compare it to a adif file.  It will mark any parks already worked automatically.  You can then export your finished report as either a .csv or .xlxm file.</Description>
     <PlatformTarget>AnyCPU</PlatformTarget>
     <ApplicationIcon>logo.ico</ApplicationIcon>
-    <Version>1.16.0</Version>
+    <Version>1.16.1</Version>
+    <PathMap>$(MSBuildProjectDirectory)=src</PathMap>
     <!-- The installer ships only the single exe, so native libraries (the
          WebView2 loader used by PotaLoginForm) are packed into it too. -->
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
@@ -42,8 +43,8 @@
     <PackageReference Include="ClosedXML" Version="0.105.1" />
     <PackageReference Include="ExcelDataReader" Version="3.9.0" />
     <PackageReference Include="ExcelDataReader.DataSet" Version="3.9.0" />
-    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
-    <PackageReference Include="System.IO.Ports" Version="10.0.12" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4370.26" />
+    <PackageReference Include="System.IO.Ports" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>

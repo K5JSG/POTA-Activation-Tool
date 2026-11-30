@@ -48,11 +48,11 @@ AppUpdatesURL={#MyAppURL}/releases
 VersionInfoVersion={#MyAppVersion}
 
 DefaultDirName={autopf}\{#MyAppPublisher}\{#MyAppName}
-DefaultGroupName={#MyAppName}
+DefaultGroupName={#MyAppPublisher}\{#MyAppName}
 DisableProgramGroupPage=yes
 ; Never offered to the user (no group page), so always use the current
-; name - otherwise an upgrade from before the rename would keep the Start
-; menu folder under the old name.
+; name - otherwise an upgrade from before the rename, or from before the
+; K5JSG\ folder, would keep the Start menu folder where it was.
 UsePreviousGroup=no
 DisableDirPage=no
 AllowNoIcons=yes
@@ -109,6 +109,13 @@ Name: "{group}\Uninstall {#MyAppName}"; Filename: "{uninstallexe}"
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "Launch {#MyAppName} now"; \
     Flags: postinstall nowait skipifsilent
+
+[InstallDelete]
+; Before 1.16.1 the shortcuts sat in a top-level Start menu folder named
+; after the app. They now live in K5JSG\<app>, so remove the old folder on
+; upgrade and leave just one.
+Type: filesandordirs; Name: "{commonprograms}\{#MyAppName}"
+Type: filesandordirs; Name: "{userprograms}\{#MyAppName}"
 
 [UninstallDelete]
 ; The desktop shortcut isn't always in this install's uninstall log: an
