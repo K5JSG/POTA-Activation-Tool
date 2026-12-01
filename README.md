@@ -52,3 +52,5 @@ This publishes a self-contained, single-file executable to `publish\` and, if In
 GNU General Public License v3.0 — see [License.txt](License.txt).
 
 Offline map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the Open Database License, via the [Protomaps](https://protomaps.com) basemap. The offline map style follows [openstreetmap-carto](https://github.com/gravitystorm/openstreetmap-carto) (CC0). Driving routes in the rove planner come from the public [OSRM](https://project-osrm.org) routing server, using OpenStreetMap data. Satellite imagery, and the street map in saved copies of the map, are from [Esri](https://www.esri.com). Built-in map libraries: [Leaflet](https://leafletjs.com) (BSD-2-Clause) and [protomaps-leaflet](https://github.com/protomaps/protomaps-leaflet) (BSD-3-Clause) — their license texts are in `MapAssets/`.
+
+Copyright © 2026 Jeremy S. Gaynor, K5JSG. All rights reserved.
